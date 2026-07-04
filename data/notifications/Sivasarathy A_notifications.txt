@@ -1,0 +1,4 @@
+[2025-10-19T19:16:00.350927300] WARNING: Your balance is NEGATIVE! Current balance: -$1200.00
+[2025-10-19T19:16:41.024902100] WARNING: Your balance is NEGATIVE! Current balance: -$1200.00
+[2025-10-19T19:17:26.691608900] WARNING: Your balance is NEGATIVE! Current balance: -$1200.00
+[2025-10-19T19:17:56.405735800] WARNING: Your balance is NEGATIVE! Current balance: -$1200.00
